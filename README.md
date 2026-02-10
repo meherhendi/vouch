@@ -229,3 +229,4 @@ comments and whitespace preserved.
 > systems like this Vouch project and others can coordinate with each
 > other. I'm not ready to publish a specification until vouch itself
 > stabilizes usage more.
+> tests
